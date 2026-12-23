@@ -1,0 +1,201 @@
+﻿hindi,english,level,category
+नमस्ते,Hello,Beginner,01 Greetings
+सुप्रभात,Good morning,Beginner,01 Greetings
+शुभ संध्या,Good evening,Beginner,01 Greetings
+धन्यवाद,Thank you,Beginner,01 Greetings
+कृपया,Please,Beginner,01 Greetings
+माफ़ कीजिए,Excuse me / Sorry,Beginner,01 Greetings
+आप कैसे हैं?,How are you?,Beginner,01 Greetings
+मैं ठीक हूँ।,I am fine.,Beginner,01 Greetings
+आपका धन्यवाद।,Thank you.,Beginner,01 Greetings
+"नमस्ते, आप कैसे हैं?","Hello, how are you?",Beginner,01 Greetings
+मैं,I,Beginner,02 People & Pronouns
+आप,You (polite),Beginner,02 People & Pronouns
+तुम,You (informal),Beginner,02 People & Pronouns
+वह,He / She / That person,Beginner,02 People & Pronouns
+हम,We,Beginner,02 People & Pronouns
+वे,They,Beginner,02 People & Pronouns
+यह,This,Beginner,02 People & Pronouns
+मेरा,My (masculine singular),Beginner,02 People & Pronouns
+आपका,"Your (polite, masculine singular)",Beginner,02 People & Pronouns
+यह मेरा दोस्त है।,This is my friend.,Beginner,02 People & Pronouns
+नाम,Name,Beginner,03 Introductions
+मेरा नाम अमित है।,My name is Amit.,Beginner,03 Introductions
+आपका नाम क्या है?,What is your name?,Beginner,03 Introductions
+मैं रीना हूँ।,I am Reena.,Beginner,03 Introductions
+यह मेरी बहन है।,This is my sister.,Beginner,03 Introductions
+वह मेरा भाई है।,He is my brother.,Beginner,03 Introductions
+हम दोस्त हैं।,We are friends.,Beginner,03 Introductions
+आप कहाँ से हैं?,Where are you from?,Beginner,03 Introductions
+मैं भारत से हूँ।,I am from India.,Beginner,03 Introductions
+"नमस्ते, मेरा नाम रीना है।","Hello, my name is Reena.",Beginner,03 Introductions
+एक,One,Beginner,04 Numbers & Time
+दो,Two,Beginner,04 Numbers & Time
+तीन,Three,Beginner,04 Numbers & Time
+चार,Four,Beginner,04 Numbers & Time
+पाँच,Five,Beginner,04 Numbers & Time
+आज,Today,Beginner,04 Numbers & Time
+कल,Tomorrow / Yesterday (depends on context),Beginner,04 Numbers & Time
+अभी,Now,Beginner,04 Numbers & Time
+आज सोमवार है।,Today is Monday.,Beginner,04 Numbers & Time
+हम कल मिलेंगे।,We will meet tomorrow.,Beginner,04 Numbers & Time
+घर,Home / House,Beginner,05 Home & Family
+कमरा,Room,Beginner,05 Home & Family
+दरवाज़ा,Door,Beginner,05 Home & Family
+किताब,Book,Beginner,05 Home & Family
+मेज़,Table,Beginner,05 Home & Family
+माँ,Mother,Beginner,05 Home & Family
+पिता,Father,Beginner,05 Home & Family
+मेरा घर यहाँ है।,My home is here.,Beginner,05 Home & Family
+मेरी किताब मेज़ पर है।,My book is on the table.,Beginner,05 Home & Family
+मेरी माँ घर पर हैं।,My mother is at home.,Beginner,05 Home & Family
+पानी,Water,Beginner,06 Food & Drink
+दूध,Milk,Beginner,06 Food & Drink
+चाय,Tea,Beginner,06 Food & Drink
+रोटी,Flatbread,Beginner,06 Food & Drink
+चावल,Rice,Beginner,06 Food & Drink
+खाना,Food / Meal,Beginner,06 Food & Drink
+मुझे पानी चाहिए।,I want water.,Beginner,06 Food & Drink
+मुझे चाय चाहिए।,I want tea.,Beginner,06 Food & Drink
+यह खाना अच्छा है।,This food is good.,Beginner,06 Food & Drink
+कृपया मुझे पानी दीजिए।,Please give me water.,Beginner,06 Food & Drink
+जाना,To go,Beginner,07 Everyday Actions
+आना,To come,Beginner,07 Everyday Actions
+खाना,To eat,Beginner,07 Everyday Actions
+पीना,To drink,Beginner,07 Everyday Actions
+पढ़ना,To read / Study,Beginner,07 Everyday Actions
+लिखना,To write,Beginner,07 Everyday Actions
+मैं घर जाता हूँ।,I go home. (masculine speaker),Beginner,07 Everyday Actions
+मैं पानी पीती हूँ।,I drink water. (feminine speaker),Beginner,07 Everyday Actions
+वह किताब पढ़ता है।,He reads a book.,Beginner,07 Everyday Actions
+हम हिंदी पढ़ते हैं।,We study Hindi.,Beginner,07 Everyday Actions
+यहाँ,Here,Beginner,08 Places & Directions
+वहाँ,There,Beginner,08 Places & Directions
+कहाँ,Where,Beginner,08 Places & Directions
+बाज़ार,Market,Beginner,08 Places & Directions
+स्कूल,School,Beginner,08 Places & Directions
+दुकान,Shop,Beginner,08 Places & Directions
+बाएँ,Left,Beginner,08 Places & Directions
+दाएँ,Right,Beginner,08 Places & Directions
+दुकान कहाँ है?,Where is the shop?,Beginner,08 Places & Directions
+स्कूल यहाँ से दाएँ है।,The school is to the right from here.,Beginner,08 Places & Directions
+क्या,What / Question marker,Beginner,09 Questions & Shopping
+कौन,Who,Beginner,09 Questions & Shopping
+कब,When,Beginner,09 Questions & Shopping
+कितना,How much,Beginner,09 Questions & Shopping
+क्यों,Why,Beginner,09 Questions & Shopping
+यह क्या है?,What is this?,Beginner,09 Questions & Shopping
+वह कौन है?,Who is that?,Beginner,09 Questions & Shopping
+आप कब आएँगे?,When will you come?,Beginner,09 Questions & Shopping
+यह कितने का है?,How much does this cost?,Beginner,09 Questions & Shopping
+मुझे दो किताबें चाहिए।,I want two books.,Beginner,09 Questions & Shopping
+मैं हिंदी सीख रहा हूँ।,I am learning Hindi. (masculine speaker),Beginner,10 Daily Conversations
+मैं हिंदी सीख रही हूँ।,I am learning Hindi. (feminine speaker),Beginner,10 Daily Conversations
+कृपया धीरे बोलिए।,Please speak slowly.,Beginner,10 Daily Conversations
+क्या आप फिर से बोल सकते हैं?,Can you say it again?,Beginner,10 Daily Conversations
+मुझे समझ नहीं आया।,I did not understand.,Beginner,10 Daily Conversations
+मैं आज घर पर हूँ।,I am at home today.,Beginner,10 Daily Conversations
+हम शाम को चाय पिएँगे।,We will drink tea in the evening.,Beginner,10 Daily Conversations
+क्या आप कल बाज़ार जाएँगे?,Will you go to the market tomorrow?,Beginner,10 Daily Conversations
+मैं अपनी बहन के साथ जाऊँगा।,I will go with my sister. (masculine speaker),Beginner,10 Daily Conversations
+"धन्यवाद, फिर मिलेंगे।","Thank you, see you again.",Beginner,10 Daily Conversations
+मैं कल बाज़ार गया था।,I went to the market yesterday. (masculine speaker),Intermediate,11 Past Experiences
+मैं कल बाज़ार गई थी।,I went to the market yesterday. (feminine speaker),Intermediate,11 Past Experiences
+मैंने एक किताब खरीदी।,I bought a book.,Intermediate,11 Past Experiences
+हमने घर पर खाना खाया।,We ate at home.,Intermediate,11 Past Experiences
+क्या आपने चाय पी?,Did you drink tea?,Intermediate,11 Past Experiences
+मैंने हिंदी का अभ्यास किया।,I practiced Hindi.,Intermediate,11 Past Experiences
+वह कल स्कूल नहीं गया।,He did not go to school yesterday.,Intermediate,11 Past Experiences
+"जब मैं पहुँचा, दुकान बंद थी।","When I arrived, the shop was closed. (masculine speaker)",Intermediate,11 Past Experiences
+मैंने अपनी बहन से बात की।,I spoke with my sister.,Intermediate,11 Past Experiences
+कल हमने साथ में खाना बनाया।,Yesterday we cooked together.,Intermediate,11 Past Experiences
+मैं कल जल्दी उठूँगा।,I will wake up early tomorrow. (masculine speaker),Intermediate,12 Future Plans
+हम अगले सप्ताह मिलेंगे।,We will meet next week.,Intermediate,12 Future Plans
+मैं शाम को किताब पढ़ूँगी।,I will read a book in the evening. (feminine speaker),Intermediate,12 Future Plans
+क्या आप हमारे साथ आएँगे?,Will you come with us?,Intermediate,12 Future Plans
+हम बाज़ार से सब्ज़ियाँ खरीदेंगे।,We will buy vegetables from the market.,Intermediate,12 Future Plans
+मैं कल हिंदी का अभ्यास करूँगा।,I will practice Hindi tomorrow. (masculine speaker),Intermediate,12 Future Plans
+हम रविवार को घर पर रहेंगे।,We will stay home on Sunday.,Intermediate,12 Future Plans
+"अगर समय मिला, तो मैं आऊँगा।","If I have time, I will come. (masculine speaker)",Intermediate,12 Future Plans
+आप कब वापस आएँगे?,When will you return?,Intermediate,12 Future Plans
+अगले महीने हम यात्रा करेंगे।,Next month we will travel.,Intermediate,12 Future Plans
+क्या आप मेरी मदद कर सकते हैं?,Could you help me?,Intermediate,13 Requests & Politeness
+कृपया यह वाक्य दोहराइए।,Please repeat this sentence.,Intermediate,13 Requests & Politeness
+क्या आप थोड़ा धीरे बोलेंगे?,Could you speak a little more slowly?,Intermediate,13 Requests & Politeness
+मुझे एक गिलास पानी दीजिए।,Please give me a glass of water.,Intermediate,13 Requests & Politeness
+क्या मैं यहाँ बैठ सकता हूँ?,May I sit here? (masculine speaker),Intermediate,13 Requests & Politeness
+क्या मैं एक सवाल पूछ सकती हूँ?,May I ask a question? (feminine speaker),Intermediate,13 Requests & Politeness
+कृपया दरवाज़ा बंद कर दीजिए।,Please close the door.,Intermediate,13 Requests & Politeness
+"माफ़ कीजिए, मुझे रास्ता बताइए।","Excuse me, please tell me the way.",Intermediate,13 Requests & Politeness
+क्या आप मुझे यह किताब दे सकते हैं?,Could you give me this book?,Intermediate,13 Requests & Politeness
+आपकी मदद के लिए धन्यवाद।,Thank you for your help.,Intermediate,13 Requests & Politeness
+यह किताब उस किताब से अच्छी है।,This book is better than that book.,Intermediate,14 Comparisons & Choices
+आज कल से ज़्यादा गर्मी है।,It is hotter today than yesterday.,Intermediate,14 Comparisons & Choices
+मुझे चाय से ज़्यादा पानी पसंद है।,I prefer water to tea.,Intermediate,14 Comparisons & Choices
+यह रास्ता छोटा है।,This route is short.,Intermediate,14 Comparisons & Choices
+दूसरा रास्ता ज़्यादा लंबा है।,The other route is longer.,Intermediate,14 Comparisons & Choices
+कौन-सी दुकान सस्ती है?,Which shop is cheaper?,Intermediate,14 Comparisons & Choices
+यह कमरा उस कमरे से बड़ा है।,This room is bigger than that room.,Intermediate,14 Comparisons & Choices
+मुझे हिंदी पढ़ना अच्छा लगता है।,I like studying Hindi.,Intermediate,14 Comparisons & Choices
+आप कौन-सी किताब चुनेंगे?,Which book will you choose?,Intermediate,14 Comparisons & Choices
+मुझे यह विकल्प बेहतर लगता है।,I think this option is better.,Intermediate,14 Comparisons & Choices
+मुझे लगता है कि यह सही है।,I think this is correct.,Intermediate,15 Reasons & Opinions
+मैं सहमत हूँ।,I agree.,Intermediate,15 Reasons & Opinions
+मैं इससे सहमत नहीं हूँ।,I do not agree with this.,Intermediate,15 Reasons & Opinions
+आप ऐसा क्यों सोचते हैं?,Why do you think so?,Intermediate,15 Reasons & Opinions
+क्योंकि आज बारिश हो रही है।,Because it is raining today.,Intermediate,15 Reasons & Opinions
+मुझे यह कहानी पसंद आई।,I liked this story.,Intermediate,15 Reasons & Opinions
+मेरे विचार से अभ्यास ज़रूरी है।,"In my opinion, practice is necessary.",Intermediate,15 Reasons & Opinions
+हमें हर दिन थोड़ा पढ़ना चाहिए।,We should study a little every day.,Intermediate,15 Reasons & Opinions
+यह तरीका आसान लगता है।,This method seems easy.,Intermediate,15 Reasons & Opinions
+मुझे लगता है कि हम कल मिल सकते हैं।,I think we can meet tomorrow.,Intermediate,15 Reasons & Opinions
+"अगर बारिश हुई, तो हम घर पर रहेंगे।","If it rains, we will stay home.",Intermediate,16 Conditions & Possibilities
+"अगर समय मिला, तो मैं किताब पढ़ूँगा।","If I have time, I will read a book. (masculine speaker)",Intermediate,16 Conditions & Possibilities
+"अगर आप चाहें, तो हम अभी चल सकते हैं।","If you want, we can go now.",Intermediate,16 Conditions & Possibilities
+शायद वह कल आएगा।,Perhaps he will come tomorrow.,Intermediate,16 Conditions & Possibilities
+हो सकता है कि दुकान बंद हो।,The shop might be closed.,Intermediate,16 Conditions & Possibilities
+"अगर मैं जल्दी उठा, तो अभ्यास करूँगा।","If I wake up early, I will practice. (masculine speaker)",Intermediate,16 Conditions & Possibilities
+"अगर आपको समझ न आए, तो पूछिए।","If you do not understand, please ask.",Intermediate,16 Conditions & Possibilities
+"जब समय होगा, हम बात करेंगे।","When there is time, we will talk.",Intermediate,16 Conditions & Possibilities
+"यदि आप तैयार हैं, तो शुरू करें।","If you are ready, let's begin.",Intermediate,16 Conditions & Possibilities
+"अगर हम रोज़ अभ्यास करें, तो बेहतर सीखेंगे।","If we practice daily, we will learn better.",Intermediate,16 Conditions & Possibilities
+मुझे रेलवे स्टेशन जाना है।,I need to go to the railway station.,Intermediate,17 Travel & Navigation
+स्टेशन यहाँ से कितनी दूर है?,How far is the station from here?,Intermediate,17 Travel & Navigation
+क्या यहाँ से बस मिलती है?,Can I get a bus from here?,Intermediate,17 Travel & Navigation
+कृपया मुझे सही रास्ता बताइए।,Please show me the correct route.,Intermediate,17 Travel & Navigation
+हमें अगले मोड़ पर बाएँ मुड़ना है।,We need to turn left at the next turn.,Intermediate,17 Travel & Navigation
+हमने कल यात्रा की योजना बनाई।,We planned the trip yesterday.,Intermediate,17 Travel & Navigation
+"अगर बस देर से आई, तो हम टैक्सी लेंगे।","If the bus is late, we will take a taxi.",Intermediate,17 Travel & Navigation
+मुझे वापसी का टिकट चाहिए।,I need a return ticket.,Intermediate,17 Travel & Navigation
+आपको किस समय पहुँचना है?,What time do you need to arrive?,Intermediate,17 Travel & Navigation
+"जब हम स्टेशन पहुँचेंगे, तब फोन करेंगे।","When we reach the station, we will call.",Intermediate,17 Travel & Navigation
+आज मुझे एक नया विषय सीखना है।,Today I need to learn a new topic.,Intermediate,18 Work & Learning
+मैंने कल अपना काम पूरा किया।,I finished my work yesterday. (masculine speaker),Intermediate,18 Work & Learning
+कृपया इस विषय को समझाइए।,Please explain this topic.,Intermediate,18 Work & Learning
+क्या आप एक उदाहरण दे सकते हैं?,Could you give an example?,Intermediate,18 Work & Learning
+मुझे इस सवाल का जवाब नहीं पता।,I do not know the answer to this question.,Intermediate,18 Work & Learning
+हमने पिछले पाठ में यह शब्द सीखा था।,We learned this word in the previous lesson.,Intermediate,18 Work & Learning
+आज हम उसी शब्द से नया वाक्य बनाएँगे।,Today we will make a new sentence with that same word.,Intermediate,18 Work & Learning
+"अगर गलती हो, तो उसे सुधारिए।","If there is a mistake, please correct it.",Intermediate,18 Work & Learning
+अभ्यास से हमारा आत्मविश्वास बढ़ता है।,Practice increases our confidence.,Intermediate,18 Work & Learning
+"मैंने जो सीखा है, उसे बातचीत में इस्तेमाल करूँगा।",I will use what I have learned in conversation. (masculine speaker),Intermediate,18 Work & Learning
+आज मेरी तबीयत ठीक नहीं है।,I am not feeling well today.,Intermediate,19 Health & Feelings
+मुझे थोड़ा आराम चाहिए।,I need some rest.,Intermediate,19 Health & Feelings
+क्या आपको बुखार है?,Do you have a fever?,Intermediate,19 Health & Feelings
+मैं कल से बेहतर महसूस कर रहा हूँ।,I feel better than yesterday. (masculine speaker),Intermediate,19 Health & Feelings
+हमें पर्याप्त पानी पीना चाहिए।,We should drink enough water.,Intermediate,19 Health & Feelings
+"अगर आप थके हैं, तो आराम कीजिए।","If you are tired, please rest.",Intermediate,19 Health & Feelings
+मुझे यह खबर सुनकर खुशी हुई।,I was happy to hear this news.,Intermediate,19 Health & Feelings
+मैं इस बात को लेकर चिंतित हूँ।,I am worried about this matter.,Intermediate,19 Health & Feelings
+"जब मैं परेशान होता हूँ, तो टहलता हूँ।","When I am stressed, I go for a walk. (masculine speaker)",Intermediate,19 Health & Feelings
+आशा है कि आप जल्दी ठीक हो जाएँगे।,I hope you get well soon.,Intermediate,19 Health & Feelings
+"नमस्ते, क्या आपके पास कुछ समय है?","Hello, do you have some time?",Intermediate,20 Connected Conversations
+"हाँ, बताइए, मैं आपकी कैसे मदद कर सकता हूँ?","Yes, tell me, how can I help? (masculine speaker)",Intermediate,20 Connected Conversations
+"मैंने कल जो किताब खरीदी थी, वह अच्छी है।",The book I bought yesterday is good.,Intermediate,20 Connected Conversations
+क्या आप मुझे बता सकते हैं कि वह कहाँ मिलेगी?,Can you tell me where I can find it?,Intermediate,20 Connected Conversations
+"अगर आप चाहें, तो हम साथ में बाज़ार जा सकते हैं।","If you want, we can go to the market together.",Intermediate,20 Connected Conversations
+मुझे लगता है कि सुबह जाना बेहतर होगा।,I think going in the morning would be better.,Intermediate,20 Connected Conversations
+"लेकिन अगर बारिश हुई, तो हम कल जाएँगे।","But if it rains, we will go tomorrow.",Intermediate,20 Connected Conversations
+तब तक हम घर पर हिंदी का अभ्यास कर सकते हैं।,"Until then, we can practice Hindi at home.",Intermediate,20 Connected Conversations
+हम पुराने शब्दों से नए वाक्य बनाएँगे।,We will make new sentences using old words.,Intermediate,20 Connected Conversations
+"बहुत अच्छा, अभ्यास के बाद फिर बात करेंगे।","Very good, we will talk again after practice.",Intermediate,20 Connected Conversations
